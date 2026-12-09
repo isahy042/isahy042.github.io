@@ -1,1 +1,59 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Carousel Music Box | Isa Lie</title><link rel="stylesheet" href="style.css"><script src="theme.js"></script><link rel="icon" href="favicon.svg"></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="header"><a aria-label="Isa Lie home" class="brand" href="index.html">isa<span>.</span></a><nav aria-label="Main navigation" class="nav"><a href="index.html">Home</a><a aria-current="page" href="projects.html">Work</a><a href="resume.html">Experience</a><a href="https://www.linkedin.com/in/isahy/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></nav></header><main id="main"><section class="page-title"><div class="eyebrow">Wellesley · Partner project · Spring 2021</div><h1>Carousel music box.</h1><p>Interactive web graphics built with JavaScript and Three.js. Wind it up, release the handle, toggle the lights and move around the scene.</p><div class="actions"><a class="textlink" href="projects.html#carousel">← Back to work</a></div></section><section class="demo-stage"><canvas id="jscanvas" width="700" height="450" aria-label="Interactive 3D carousel music box" tabindex="0"></canvas><div id="demo-status" role="status"><img src="images/carouselcover.jpg" alt="Original carousel project screenshot"><p id="demo-message">Loading the interactive demo…</p></div></section><div class="demo-controls" aria-label="Carousel controls"><button class="button primary" id="wind">Wind up (W)</button><button class="button" id="release">Release (R)</button><button class="button" id="light">Toggle lights (E)</button><button class="button" id="zoom-in">Zoom +</button><button class="button" id="zoom-out">Zoom −</button></div><p class="demo-help">Drag inside the scene to move the camera. Use the buttons or keyboard shortcuts. Best viewed on a computer; touch dragging is also supported.</p></main><footer class="footer"><div><h2>Let's connect.</h2><p>Greater Seattle Area · Software engineering, graphics &amp; XR</p></div><div class="footer-links"><a href="mailto:isahy042@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/isahy/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="https://github.com/isahy042" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div><p class="fine">© 2026 Isa Lie </p></footer></div><script>function demoFailed(){document.getElementById('demo-status').hidden=false;document.getElementById('demo-message').textContent='The live demo could not start. Check your internet connection and WebGL support, then reload.';document.querySelectorAll('.demo-controls button').forEach(b=>b.disabled=true);}window.addEventListener('error',function(e){if(e.filename&&e.filename.includes('carousel.js'))demoFailed();});</script><script src="https://cdn.jsdelivr.net/npm/three@0.95.0/build/three.min.js" onerror="demoFailed()"></script><script>if(window.THREE){var script=document.createElement('script');script.src='carousel.js';script.onerror=demoFailed;document.body.appendChild(script);}else demoFailed();</script></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Carousel Music Box | Isa Lie</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js"></script>
+    <link rel="icon" href="favicon.svg">
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <div class="wrap">
+        <header class="header"><a aria-label="Isa Lie home" class="brand" href="index.html">isa<span>.</span></a>
+            <nav aria-label="Main navigation" class="nav"><a href="index.html">Home</a><a aria-current="page"
+                    href="projects.html">Work</a><a href="resume.html">Experience</a><a
+                    href="https://www.linkedin.com/in/isahy/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="page-title">
+                <div class="eyebrow">Wellesley · Partner project · Spring 2021</div>
+                <h1>Carousel music box.</h1>
+                <p>Interactive web graphics built with JavaScript and Three.js. Wind it up, release the handle, toggle
+                    the lights and move around the scene.</p>
+                <div class="actions"><a class="textlink" href="projects.html#carousel">← Back to work</a></div>
+            </section>
+            <section class="demo-stage"><canvas id="jscanvas" width="700" height="450"
+                    aria-label="Interactive 3D carousel music box" tabindex="0"></canvas>
+                <div id="demo-status" role="status"><img src="images/carouselcover.jpg"
+                        alt="Original carousel project screenshot">
+                    <p id="demo-message">Loading the interactive demo…</p>
+                </div>
+            </section>
+            <div class="demo-controls" aria-label="Carousel controls"><button class="button primary" id="wind">Wind up
+                    (W)</button><button class="button" id="release">Release (R)</button><button class="button"
+                    id="light">Toggle lights (E)</button><button class="button" id="zoom-in">Zoom +</button><button
+                    class="button" id="zoom-out">Zoom −</button></div>
+            <p class="demo-help">Drag inside the scene to move the camera. Use the buttons or keyboard shortcuts. Best
+                viewed on a computer; touch dragging is also supported.</p>
+        </main>
+        <footer class="footer">
+            <div>
+                <h2>Let's connect.</h2>
+                <p>Greater Seattle Area, WA · Software engineering, graphics &amp; XR</p>
+            </div>
+            <div class="footer-links"><a href="mailto:isahy042@gmail.com">Email ↗</a><a
+                    href="https://www.linkedin.com/in/isahy/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a
+                    href="https://github.com/isahy042" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div>
+            <p class="fine">© 2026 Isa Lie </p>
+        </footer>
+    </div>
+    <script>function demoFailed() { document.getElementById('demo-status').hidden = false; document.getElementById('demo-message').textContent = 'The live demo could not start. Check your internet connection and WebGL support, then reload.'; document.querySelectorAll('.demo-controls button').forEach(b => b.disabled = true); } window.addEventListener('error', function (e) { if (e.filename && e.filename.includes('carousel.js')) demoFailed(); });</script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.95.0/build/three.min.js" onerror="demoFailed()"></script>
+    <script>if (window.THREE) { var script = document.createElement('script'); script.src = 'carousel.js'; script.onerror = demoFailed; document.body.appendChild(script); } else demoFailed();</script>
+</body>
+
+</html>

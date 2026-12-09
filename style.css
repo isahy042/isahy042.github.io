@@ -7,3 +7,7 @@
 
 /* Professional work showcase */
 .featured-work{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:stretch;border:1px solid var(--line);border-radius:4px;padding:28px;background:var(--white);margin-bottom:30px}.featured-work .meta,.showcase-panel .meta{color:var(--accent)}.featured-work h3,.showcase-panel h3{font-family:Georgia,serif;font-weight:400;font-size:clamp(1.65rem,2.5vw,2.3rem);margin:10px 0 12px}.featured-work p{margin:10px 0}.showcase-panel{padding:24px;background:var(--soft);border:1px solid var(--line);border-radius:3px;min-width:0}.public-links{gap:9px;align-items:center;margin:20px 0 12px}.public-links .button{font-size:.82rem;padding:9px 12px}.public-links .textlink{font-size:.85rem}.resource-note{font-size:.77rem!important;line-height:1.6;color:var(--muted)}.contributions-title{font-size:1.15rem;margin:24px 0 8px}.intro-panel .fact b{text-align:right}@media(max-width:800px){.featured-work{grid-template-columns:1fr;padding:20px;gap:20px}.showcase-panel{padding:20px}}
+
+.video-card > a:hover {
+    text-decoration: none;
+}
