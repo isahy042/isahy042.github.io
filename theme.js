@@ -1,2 +1,2 @@
-// Set this default after choosing a palette in palette-preview.html.
-(function(){const defaultTheme='forest';const themes=['forest','lavender','ocean','rose','night'];const candidate=new URLSearchParams(location.search).get('theme');const selected=themes.includes(candidate)?candidate:defaultTheme;document.documentElement.dataset.theme=selected;if(themes.includes(candidate))document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('a[href]').forEach(a=>{const href=a.getAttribute('href');if(/^([\w-]+\.html)(#.*)?$/.test(href)){const parts=href.split('#');a.href=parts[0]+'?theme='+selected+(parts[1]?'#'+parts[1]:'');}});});})();
+// Fixed site theme: Peach & Pine.
+document.documentElement.dataset.theme = 'peach';
